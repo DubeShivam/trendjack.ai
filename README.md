@@ -1,0 +1,1 @@
+# trendjack.ai
